@@ -14,4 +14,4 @@ Welcome to the command_hello wiki!
 *용어2
  *용어 2-1
 #문서 링크
-[Test] (https://github.com/sinbba77/study)|
+[Test] (https://github.com/youngbin223/command_hello)
